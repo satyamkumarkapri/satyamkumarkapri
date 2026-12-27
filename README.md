@@ -12,19 +12,19 @@
   <br/><br/>
 
   <a href="https://satyamkapri.tech" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-satyamkapri.tech-151922?style=for-the-badge&logo=googlechrome&logoColor=D6B46A&labelColor=090B10" alt="Portfolio: satyamkapri.tech" />
+    <img src="assets/icons/btn-portfolio.svg" alt="Portfolio: satyamkapri.tech" height="36" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/satyamkumarkapri/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-satyamkumarkapri-151922?style=for-the-badge&logo=linkedin&logoColor=4CA8FF&labelColor=090B10" alt="LinkedIn: satyamkumarkapri" />
+    <img src="assets/icons/btn-linkedin.svg" alt="LinkedIn: satyamkumarkapri" height="36" />
   </a>
   &nbsp;
   <a href="https://www.codechef.com/users/kl_2500031975" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-4%E2%98%85%20%C2%B7%202128%20Peak-151922?style=for-the-badge&logo=codechef&logoColor=D6B46A&labelColor=090B10" alt="CodeChef: 4-Star 2128 Peak" />
+    <img src="assets/icons/btn-codechef.svg" alt="CodeChef: 4-Star 2128 Peak" height="36" />
   </a>
   &nbsp;
   <a href="https://leetcode.com/u/satyamkapri17/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-1975%20%C2%B7%20Top%203.06%25-151922?style=for-the-badge&logo=leetcode&logoColor=4CA8FF&labelColor=090B10" alt="LeetCode: 1975 Top 3.06%" />
+    <img src="assets/icons/btn-leetcode.svg" alt="LeetCode: 1975 Top 3.06%" height="36" />
   </a>
 
 </div>
@@ -250,7 +250,7 @@ High-concurrency HTTP/1.1 web server engineered in C11 using Linux sockets, edge
 
 <div align="center">
   <a href="https://github.com/satyamkumarkapri?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-satyamkumarkapri-151922?style=for-the-badge&logo=github&logoColor=D6B46A&labelColor=090B10" alt="Explore All Repositories" />
+    <img src="assets/icons/btn-explore-repos.svg" alt="Explore All Repositories" height="36" />
   </a>
 </div>
 
@@ -325,41 +325,41 @@ High-concurrency HTTP/1.1 web server engineered in C11 using Linux sockets, edge
 <div align="center">
 
   <a href="https://satyamkapri.tech" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-satyamkapri.tech-151922?style=for-the-badge&logo=googlechrome&logoColor=D6B46A&labelColor=090B10" alt="Portfolio: satyamkapri.tech" />
+    <img src="assets/icons/btn-portfolio.svg" alt="Portfolio: satyamkapri.tech" height="36" />
   </a>
   &nbsp;
   <a href="https://github.com/satyamkumarkapri" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-satyamkumarkapri-151922?style=for-the-badge&logo=github&logoColor=F1F3F7&labelColor=090B10" alt="GitHub: satyamkumarkapri" />
+    <img src="assets/icons/btn-github.svg" alt="GitHub: satyamkumarkapri" height="36" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/satyamkumarkapri/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-satyamkumarkapri-151922?style=for-the-badge&logo=linkedin&logoColor=4CA8FF&labelColor=090B10" alt="LinkedIn: satyamkumarkapri" />
+    <img src="assets/icons/btn-linkedin.svg" alt="LinkedIn: satyamkumarkapri" height="36" />
   </a>
   &nbsp;
   <a href="https://x.com/satyam_kapri" target="_blank">
-    <img src="https://img.shields.io/badge/X-@satyam__kapri-151922?style=for-the-badge&logo=x&logoColor=F1F3F7&labelColor=090B10" alt="X (Twitter): @satyam_kapri" />
+    <img src="assets/icons/btn-x.svg" alt="X (Twitter): @satyam_kapri" height="36" />
   </a>
 
   <br/><br/>
 
   <a href="https://www.instagram.com/its.satyamkapri/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-its.satyamkapri-151922?style=for-the-badge&logo=instagram&logoColor=9B82FF&labelColor=090B10" alt="Instagram: its.satyamkapri" />
+    <img src="assets/icons/btn-instagram.svg" alt="Instagram: its.satyamkapri" height="36" />
   </a>
   &nbsp;
   <a href="https://www.snapchat.com/add/its.satyamkapri" target="_blank">
-    <img src="https://img.shields.io/badge/Snapchat-its.satyamkapri-151922?style=for-the-badge&logo=snapchat&logoColor=D6B46A&labelColor=090B10" alt="Snapchat: its.satyamkapri" />
+    <img src="assets/icons/btn-snapchat.svg" alt="Snapchat: its.satyamkapri" height="36" />
   </a>
   &nbsp;
   <a href="https://leetcode.com/u/satyamkapri17/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-satyamkapri17-151922?style=for-the-badge&logo=leetcode&logoColor=4CA8FF&labelColor=090B10" alt="LeetCode: satyamkapri17" />
+    <img src="assets/icons/btn-leetcode.svg" alt="LeetCode: satyamkapri17" height="36" />
   </a>
   &nbsp;
   <a href="https://www.codechef.com/users/kl_2500031975" target="_blank">
-    <img src="https://img.shields.io/badge/CodeChef-kl__2500031975-151922?style=for-the-badge&logo=codechef&logoColor=D6B46A&labelColor=090B10" alt="CodeChef: kl_2500031975" />
+    <img src="assets/icons/btn-codechef.svg" alt="CodeChef: kl_2500031975" height="36" />
   </a>
   &nbsp;
   <a href="mailto:satyamkumarkapri17@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Send%20Email-151922?style=for-the-badge&logo=gmail&logoColor=D6B46A&labelColor=090B10" alt="Email Satyam Kumar Kapri" />
+    <img src="assets/icons/btn-email.svg" alt="Email Satyam Kumar Kapri" height="36" />
   </a>
 
 </div>
