@@ -101,15 +101,24 @@ My goal is to develop strong engineering fundamentals and build meaningful techn
 
 **PROGRAMMING LANGUAGES**
 <br/>
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,c,html,css&theme=dark" alt="Java, Python, JavaScript, TypeScript, C, HTML, CSS" />
+<img src="assets/icons/java.svg" alt="Java" width="32" height="32" />&nbsp;
+<img src="assets/icons/python.svg" alt="Python" width="32" height="32" />&nbsp;
+<img src="assets/icons/javascript.svg" alt="JavaScript" width="32" height="32" />&nbsp;
+<img src="assets/icons/typescript.svg" alt="TypeScript" width="32" height="32" />&nbsp;
+<img src="assets/icons/c.svg" alt="C" width="32" height="32" />&nbsp;
+<img src="assets/icons/html5.svg" alt="HTML5" width="32" height="32" />&nbsp;
+<img src="assets/icons/css3.svg" alt="CSS3" width="32" height="32" />
 <br/>
-`Java` `Python` `JavaScript` `TypeScript` `C` `SQL` `HTML` `CSS`
+`Java` `Python` `JavaScript` `TypeScript` `C` `SQL` `HTML5` `CSS3`
 
 <br/>
 
 **FRONTEND**
 <br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark" alt="React, Next.js, Vite, Tailwind CSS" />
+<img src="assets/icons/react.svg" alt="React" width="32" height="32" />&nbsp;
+<img src="assets/icons/nextjs.svg" alt="Next.js" width="32" height="32" />&nbsp;
+<img src="assets/icons/vite.svg" alt="Vite" width="32" height="32" />&nbsp;
+<img src="assets/icons/tailwindcss.svg" alt="Tailwind CSS" width="32" height="32" />
 <br/>
 `React` `Next.js` `Vite` `Tailwind CSS`
 
@@ -117,7 +126,9 @@ My goal is to develop strong engineering fundamentals and build meaningful techn
 
 **BACKEND**
 <br/>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,fastapi&theme=dark" alt="Spring Boot, Node.js, FastAPI" />
+<img src="assets/icons/springboot.svg" alt="Spring Boot" width="32" height="32" />&nbsp;
+<img src="assets/icons/nodejs.svg" alt="Node.js" width="32" height="32" />&nbsp;
+<img src="assets/icons/fastapi.svg" alt="FastAPI" width="32" height="32" />
 <br/>
 `Spring Boot` `Node.js` `FastAPI`
 
@@ -126,7 +137,9 @@ My goal is to develop strong engineering fundamentals and build meaningful techn
 
 **DATABASES**
 <br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark" alt="PostgreSQL, MongoDB, Neon" />
+<img src="assets/icons/postgresql.svg" alt="PostgreSQL" width="32" height="32" />&nbsp;
+<img src="assets/icons/mongodb.svg" alt="MongoDB" width="32" height="32" />&nbsp;
+<img src="assets/icons/neon.svg" alt="Neon" width="32" height="32" />
 <br/>
 `PostgreSQL` `MongoDB` `Neon`
 
@@ -134,15 +147,25 @@ My goal is to develop strong engineering fundamentals and build meaningful techn
 
 **AI / ML**
 <br/>
-<img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" alt="PyTorch, OpenCV, Hugging Face, Generative AI" />
+<img src="assets/icons/pytorch.svg" alt="PyTorch" width="32" height="32" />&nbsp;
+<img src="assets/icons/opencv.svg" alt="OpenCV" width="32" height="32" />&nbsp;
+<img src="assets/icons/huggingface.svg" alt="Hugging Face" width="32" height="32" />&nbsp;
+<img src="assets/icons/generative-ai.svg" alt="Generative AI" width="32" height="32" />
 <br/>
 `PyTorch` `OpenCV` `Hugging Face` `Generative AI`
 
 <br/>
 
-**TOOLS**
+**TOOLS &amp; CLOUD**
 <br/>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,aws,vercel&theme=dark" alt="Git, GitHub, Docker, Linux, Postman, AWS, Vercel, Render" />
+<img src="assets/icons/git.svg" alt="Git" width="32" height="32" />&nbsp;
+<img src="assets/icons/github.svg" alt="GitHub" width="32" height="32" />&nbsp;
+<img src="assets/icons/docker.svg" alt="Docker" width="32" height="32" />&nbsp;
+<img src="assets/icons/linux.svg" alt="Linux" width="32" height="32" />&nbsp;
+<img src="assets/icons/postman.svg" alt="Postman" width="32" height="32" />&nbsp;
+<img src="assets/icons/aws.svg" alt="AWS" width="32" height="32" />&nbsp;
+<img src="assets/icons/vercel.svg" alt="Vercel" width="32" height="32" />&nbsp;
+<img src="assets/icons/render.svg" alt="Render" width="32" height="32" />
 <br/>
 `Git` `GitHub` `Docker` `Linux` `Postman` `AWS` `Vercel` `Render`
 
