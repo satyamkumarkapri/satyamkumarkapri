@@ -12,13 +12,13 @@
   <rect x="28" y="114" width="64" height="3" rx="1.5" fill="#9B82FF"/>
   <text x="28" y="146" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#929AAA">SATYAM KUMAR KAPRI // ENGINEERING SHOWCASE</text>
   
-    <g transform="translate(405, 44)" fill="none" stroke-linecap="round">
-      <line x1="20" y1="45" x2="20" y2="65" stroke="{BLUE}" stroke-width="4"/>
-      <line x1="36" y1="30" x2="36" y2="80" stroke="{VIOLET}" stroke-width="4"/>
-      <line x1="52" y1="16" x2="52" y2="94" stroke="{GOLD}" stroke-width="4"/>
-      <line x1="68" y1="26" x2="68" y2="84" stroke="{BLUE}" stroke-width="4"/>
-      <line x1="84" y1="12" x2="84" y2="98" stroke="{VIOLET}" stroke-width="4"/>
-      <line x1="100" y1="32" x2="100" y2="78" stroke="{BLUE}" stroke-width="4"/>
-      <line x1="116" y1="42" x2="116" y2="68" stroke="{GOLD}" stroke-width="4"/>
+    <g transform="translate(405, 38)" fill="none" stroke-linecap="round">
+      <line x1="20" y1="45" x2="20" y2="65" stroke="#4CA8FF" stroke-width="4"/>
+      <line x1="36" y1="30" x2="36" y2="80" stroke="#9B82FF" stroke-width="4"/>
+      <line x1="52" y1="16" x2="52" y2="94" stroke="#D6B46A" stroke-width="4"/>
+      <line x1="68" y1="26" x2="68" y2="84" stroke="#4CA8FF" stroke-width="4"/>
+      <line x1="84" y1="12" x2="84" y2="98" stroke="#9B82FF" stroke-width="4"/>
+      <line x1="100" y1="32" x2="100" y2="78" stroke="#4CA8FF" stroke-width="4"/>
+      <line x1="116" y1="42" x2="116" y2="68" stroke="#D6B46A" stroke-width="4"/>
     </g>
 </svg>

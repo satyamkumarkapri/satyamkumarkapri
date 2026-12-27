@@ -7,6 +7,9 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - "assets/github-contribution-snake.svg"
+      - "assets/github-contribution-snake-dark.svg"
 
 permissions:
   contents: write
@@ -18,18 +21,19 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
       - name: Generate Contribution Snake
         uses: Platane/snk@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: satyamkumarkapri
           outputs: |
-            dist/github-contribution-snake.svg
-            dist/github-contribution-snake-dark.svg?palette=github-dark&color_snake=#4CA8FF&color_dots=#151922,#1E3A5F,#2E6DA4,#4CA8FF,#D6B46A
+            assets/github-contribution-snake.svg
+            assets/github-contribution-snake-dark.svg?palette=github-dark&color_snake=#4CA8FF&color_dots=#151922,#1E3A5F,#2E6DA4,#4CA8FF,#D6B46A
 
-      - name: Deploy to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+      - name: Commit & Push Generated SVGs
+        uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          commit_message: "chore: update contribution snake [skip ci]"
+          file_pattern: "assets/github-contribution-snake*.svg"

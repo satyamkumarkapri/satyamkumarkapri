@@ -12,11 +12,11 @@
   <rect x="28" y="114" width="64" height="3" rx="1.5" fill="#D6B46A"/>
   <text x="28" y="146" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#929AAA">SATYAM KUMAR KAPRI // ENGINEERING SHOWCASE</text>
   
-    <g transform="translate(405, 36)" fill="none">
-      <rect x="0" y="0" width="150" height="106" rx="10" fill="{CARD}" stroke="{BORDER}" stroke-width="1.4"/>
-      <rect x="14" y="16" width="52" height="18" rx="4" fill="{BG}" stroke="{GOLD}" stroke-opacity="0.6"/>
-      <rect x="14" y="46" width="122" height="10" rx="3" fill="{BLUE}" fill-opacity="0.35"/>
-      <rect x="14" y="64" width="96" height="10" rx="3" fill="{GOLD}" fill-opacity="0.45"/>
-      <rect x="14" y="82" width="110" height="10" rx="3" fill="{VIOLET}" fill-opacity="0.35"/>
+    <g transform="translate(405, 34)" fill="none">
+      <rect x="0" y="0" width="150" height="106" rx="10" fill="#151922" stroke="#232A3B" stroke-width="1.4"/>
+      <rect x="14" y="16" width="52" height="18" rx="4" fill="#090B10" stroke="#D6B46A" stroke-opacity="0.6"/>
+      <rect x="14" y="46" width="122" height="10" rx="3" fill="#4CA8FF" fill-opacity="0.35"/>
+      <rect x="14" y="64" width="96" height="10" rx="3" fill="#D6B46A" fill-opacity="0.45"/>
+      <rect x="14" y="82" width="110" height="10" rx="3" fill="#9B82FF" fill-opacity="0.35"/>
     </g>
 </svg>
