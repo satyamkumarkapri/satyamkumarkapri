@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Satyam Kumar Kapri Engineering Terminal Profile">
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="#090B10" stroke="#232A3B" stroke-width="1.5"/>
+
+  <!-- Terminal Header -->
+  <rect x="1" y="1" width="1198" height="40" rx="14" fill="#151922"/>
+  <rect x="1" y="28" width="1198" height="14" fill="#151922"/>
+  <line x1="1" y1="42" x2="1199" y2="42" stroke="#232A3B" stroke-width="1"/>
+  <circle cx="24" cy="21" r="6" fill="#FF5F56"/>
+  <circle cx="44" cy="21" r="6" fill="#FFBD2E"/>
+  <circle cx="64" cy="21" r="6" fill="#27C93F"/>
+  <text x="600" y="25" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#929AAA">satyam@obsidian-dev: ~/profile — zsh</text>
+
+  <!-- Terminal Body -->
+  <g font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="14">
+    <!-- whoami -->
+    <text x="32" y="78" fill="#4CA8FF">❯</text>
+    <text x="50" y="78" fill="#D6B46A">whoami</text>
+    <text x="32" y="102" fill="#F1F3F7">Satyam Kumar Kapri — Computer Science &amp; Engineering Undergraduate</text>
+
+    <!-- education -->
+    <text x="32" y="136" fill="#4CA8FF">❯</text>
+    <text x="50" y="136" fill="#D6B46A">education</text>
+    <text x="32" y="160" fill="#F1F3F7">B.Tech in Computer Science &amp; Engineering · KL University (2nd Year)</text>
+
+    <!-- interests -->
+    <text x="32" y="194" fill="#4CA8FF">❯</text>
+    <text x="50" y="194" fill="#D6B46A">interests</text>
+    <text x="32" y="218" fill="#F1F3F7">[ Artificial Intelligence, Machine Learning, Full-Stack Engineering, Competitive Programming ]</text>
+
+    <!-- current_focus -->
+    <text x="32" y="252" fill="#4CA8FF">❯</text>
+    <text x="50" y="252" fill="#D6B46A">current_focus</text>
+    <text x="32" y="276" fill="#F1F3F7">Java &amp; DSA · Software Architecture · Backend Engineering · Practical AI Products</text>
+
+    <!-- engineering_philosophy -->
+    <text x="640" y="78" fill="#4CA8FF">❯</text>
+    <text x="658" y="78" fill="#D6B46A">engineering_philosophy</text>
+    <rect x="640" y="94" width="524" height="192" rx="10" fill="#151922" stroke="#232A3B" stroke-width="1"/>
+    <text x="662" y="126" fill="#9B82FF">const</text>
+    <text x="712" y="126" fill="#F1F3F7">principles = &#123;</text>
+    <text x="682" y="156" fill="#D6B46A">clarity:</text>
+    <text x="772" y="156" fill="#F1F3F7">"Clean, modular, maintainable code",</text>
+    <text x="682" y="186" fill="#D6B46A">rigor:</text>
+    <text x="772" y="186" fill="#F1F3F7">"Strong algorithmic foundations",</text>
+    <text x="682" y="216" fill="#D6B46A">impact:</text>
+    <text x="772" y="216" fill="#F1F3F7">"Solve real-world user problems",</text>
+    <text x="682" y="246" fill="#D6B46A">mindset:</text>
+    <text x="772" y="246" fill="#4CA8FF">"Ship, measure, iterate continuously"</text>
+    <text x="662" y="272" fill="#F1F3F7">&#125;;</text>
+  </g>
+</svg>
