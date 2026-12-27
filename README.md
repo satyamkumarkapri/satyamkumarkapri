@@ -1,5 +1,5 @@
 <!-- ========================================================================= -->
-<!-- SATYAM KUMAR KAPRI // PREMIUM OBSIDIAN ENGINEERING IDENTITY               -->
+<!-- SATYAM KUMAR KAPRI // 2ND-YEAR B.TECH CSE UNDERGRADUATE                 -->
 <!-- GitHub: https://github.com/satyamkumarkapri                               -->
 <!-- Portfolio: https://satyamkapri.tech                                      -->
 <!-- ========================================================================= -->
@@ -7,7 +7,7 @@
 <!-- 01 / HERO AND PROFESSIONAL IDENTITY -->
 <div align="center">
 
-  <img src="assets/hero-banner.svg" alt="Satyam Kumar Kapri — AI Engineer, Full-Stack Developer, Software Engineer" width="100%" />
+  <img src="assets/hero-banner.svg" alt="Satyam Kumar Kapri — Computer Science Undergraduate and Aspiring Software Developer" width="100%" />
 
   <br/><br/>
 
@@ -35,14 +35,18 @@
   <img src="assets/section-divider.svg" alt="" width="100%" />
 </div>
 
-## 02 / THE ENGINEER
+## 01 / THE DEVELOPER IN PROGRESS
 
-I'm **Satyam Kumar Kapri**, a Computer Science & Engineering undergraduate (`B.Tech CSE`) at **KL University**.
+Hi, I'm **Satyam Kumar Kapri**, a second-year Computer Science and Engineering undergraduate at **KL University**.
 
-My work sits at the intersection of **Artificial Intelligence**, **Full-Stack Software Engineering**, and **Algorithmic Problem Solving**. I focus on turning practical ideas into well-architected applications—combining strong foundations in Java and Data Structures with modern backend engineering, databases, and applied machine learning.
+I'm passionate about programming, artificial intelligence, machine learning, full-stack development and solving challenging algorithmic problems.
+
+I enjoy turning ideas into practical projects, exploring new technologies and continuously improving my software development skills through hands-on learning.
+
+My goal is to develop strong engineering fundamentals and build meaningful technology products.
 
 <div align="center">
-  <img src="assets/engineering-terminal.svg" alt="Satyam Kumar Kapri — Engineering Terminal Profile" width="100%" />
+  <img src="assets/engineering-terminal.svg" alt="Satyam Kumar Kapri — Student Terminal Profile" width="100%" />
 </div>
 
 <br/>
@@ -51,7 +55,7 @@ My work sits at the intersection of **Artificial Intelligence**, **Full-Stack So
   <img src="assets/section-divider.svg" alt="" width="100%" />
 </div>
 
-## 03 / COMPETITIVE PROGRAMMING
+## 02 / PROBLEM SOLVING & RECOGNITION
 
 <div align="center">
   <img src="assets/cp-metrics.svg" alt="CodeChef and LeetCode Verified Competitive Programming Metrics" width="100%" />
@@ -83,7 +87,7 @@ My work sits at the intersection of **Artificial Intelligence**, **Full-Stack So
   <img src="assets/section-divider.svg" alt="" width="100%" />
 </div>
 
-## 04 / TECHNOLOGY AND ENGINEERING STACK
+## 03 / TECHNOLOGY & LEARNING STACK
 
 <div align="center">
   <img src="assets/technology-stack.svg" alt="Categorized Technology and Engineering Stack" width="100%" />
@@ -150,7 +154,7 @@ My work sits at the intersection of **Artificial Intelligence**, **Full-Stack So
   <img src="assets/section-divider.svg" alt="" width="100%" />
 </div>
 
-## 05 / SELECTED ENGINEERING PROJECTS
+## 04 / SELECTED PROJECTS & BUILDS
 
 <table>
 <tr>
@@ -256,7 +260,7 @@ High-concurrency HTTP/1.1 web server engineered in C11 using Linux sockets, edge
   <img src="assets/section-divider.svg" alt="" width="100%" />
 </div>
 
-## 06 / GITHUB ENGINEERING ACTIVITY
+## 05 / GITHUB DEVELOPMENT ACTIVITY
 
 <div align="center">
 
@@ -280,7 +284,7 @@ High-concurrency HTTP/1.1 web server engineered in C11 using Linux sockets, edge
   <img src="assets/section-divider.svg" alt="" width="100%" />
 </div>
 
-## 07 / CONTRIBUTION ANIMATION
+## 06 / CONTRIBUTION ANIMATION
 
 <div align="center">
   <picture>
@@ -296,7 +300,7 @@ High-concurrency HTTP/1.1 web server engineered in C11 using Linux sockets, edge
   <img src="assets/section-divider.svg" alt="" width="100%" />
 </div>
 
-## 08 / CURRENT ENGINEERING DIRECTION
+## 07 / CURRENT LEARNING DIRECTION
 
 <div align="center">
   <img src="assets/engineering-roadmap.svg" alt="Current Engineering Direction Roadmap" width="100%" />
@@ -316,7 +320,7 @@ High-concurrency HTTP/1.1 web server engineered in C11 using Linux sockets, edge
   <img src="assets/section-divider.svg" alt="" width="100%" />
 </div>
 
-## 09 / LET'S CONNECT
+## 08 / LET'S CONNECT
 
 <div align="center">
 

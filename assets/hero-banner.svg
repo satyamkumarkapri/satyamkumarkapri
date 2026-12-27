@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" width="100%" role="img" aria-label="Satyam Kumar Kapri — AI Engineer, Full-Stack Developer, Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 340" width="100%" role="img" aria-label="Satyam Kumar Kapri — Computer Science Undergraduate and Aspiring Software Developer">
   <defs>
     <radialGradient id="obsidian-glow" cx="25%" cy="25%" r="75%">
       <stop offset="0%" stop-color="#192132"/>
@@ -38,36 +38,36 @@
     <circle cx="820" cy="50" r="2.5" fill="#D6B46A" fill-opacity="0.7"/>
   </g>
 
-  <!-- Status Pill -->
+  <!-- Academic Status Pill -->
   <g transform="translate(52, 36)">
-    <rect x="0" y="0" width="286" height="28" rx="14" fill="#151922" stroke="#232A3B" stroke-width="1"/>
+    <rect x="0" y="0" width="322" height="28" rx="14" fill="#151922" stroke="#232A3B" stroke-width="1"/>
     <circle cx="16" cy="14" r="4" fill="#4CA8FF"/>
-    <text x="30" y="18" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#F1F3F7" letter-spacing="1.4">OBSIDIAN ENGINEERING PROFILE</text>
+    <text x="30" y="18" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#F1F3F7" letter-spacing="1.2">KL UNIVERSITY | 2ND-YEAR B.TECH CSE</text>
   </g>
 
   <!-- Main Heading -->
   <rect x="52" y="84" width="4" height="50" rx="2" fill="url(#gold-grad)"/>
   <text x="70" y="124" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="46" font-weight="800" fill="#F1F3F7" letter-spacing="2">SATYAM KUMAR KAPRI</text>
 
-  <!-- Professional Identity -->
-  <text x="52" y="162" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="15" font-weight="600" fill="url(#gold-grad)" letter-spacing="2.2">AI ENGINEER  |  FULL-STACK DEVELOPER  |  SOFTWARE ENGINEER</text>
+  <!-- Professional Subtitle -->
+  <text x="52" y="162" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="14" font-weight="600" fill="url(#gold-grad)" letter-spacing="1.8">COMPUTER SCIENCE UNDERGRADUATE | ASPIRING SOFTWARE DEVELOPER</text>
 
   <!-- Tagline -->
-  <text x="52" y="206" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="600" fill="#4CA8FF">"Engineering Intelligence. Building What's Next."</text>
+  <text x="52" y="206" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600" fill="#4CA8FF">"Learning. Building. Innovating."</text>
 
-  <!-- Secondary Description -->
-  <text x="52" y="238" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" fill="#929AAA">Building intelligent applications, scalable software systems and meaningful digital products.</text>
+  <!-- Supporting Description -->
+  <text x="52" y="238" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" fill="#929AAA">Exploring AI, software engineering and intelligent applications through hands-on projects.</text>
 
-  <!-- Highlight Chips -->
+  <!-- Technology Focus Labels -->
   <g transform="translate(52, 260)" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12">
-    <rect x="0" y="0" width="128" height="28" rx="6" fill="#151922" stroke="#232A3B"/>
-    <text x="64" y="18" text-anchor="middle" fill="#D6B46A">AI &amp; ML SYSTEMS</text>
+    <rect x="0" y="0" width="188" height="28" rx="6" fill="#151922" stroke="#232A3B"/>
+    <text x="94" y="18" text-anchor="middle" fill="#D6B46A">AI &amp; MACHINE LEARNING</text>
 
-    <rect x="140" y="0" width="152" height="28" rx="6" fill="#151922" stroke="#232A3B"/>
-    <text x="216" y="18" text-anchor="middle" fill="#F1F3F7">FULL-STACK &amp; APIs</text>
+    <rect x="200" y="0" width="196" height="28" rx="6" fill="#151922" stroke="#232A3B"/>
+    <text x="298" y="18" text-anchor="middle" fill="#F1F3F7">FULL-STACK DEVELOPMENT</text>
 
-    <rect x="304" y="0" width="166" height="28" rx="6" fill="#151922" stroke="#232A3B"/>
-    <text x="387" y="18" text-anchor="middle" fill="#4CA8FF">ALGORITHMS &amp; JAVA</text>
+    <rect x="408" y="0" width="166" height="28" rx="6" fill="#151922" stroke="#232A3B"/>
+    <text x="491" y="18" text-anchor="middle" fill="#4CA8FF">ALGORITHMS &amp; JAVA</text>
   </g>
   
     <!-- Portrait Frame -->
@@ -81,7 +81,7 @@
       <rect x="8" y="212" width="252" height="60" fill="url(#portrait-fade)" clip-path="url(#portrait-clip)"/>
       <path d="M 16 24 L 16 16 L 24 16" fill="none" stroke="#D6B46A" stroke-width="1.5"/>
       <path d="M 244 16 L 252 16 L 252 24" fill="none" stroke="#4CA8FF" stroke-width="1.5"/>
-      <circle cx="24" cy="256" r="3.5" fill="#4CA8FF"/>
-      <text x="36" y="260" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#F1F3F7" letter-spacing="1.1">KL UNIVERSITY · B.TECH CSE</text>
+      <circle cx="20" cy="256" r="3.5" fill="#4CA8FF"/>
+      <text x="31" y="260" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="10.2" fill="#F1F3F7" letter-spacing="0.7">KL UNIVERSITY | 2ND-YEAR B.TECH CSE</text>
     </g>
 </svg>
