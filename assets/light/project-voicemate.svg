@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180" role="img" aria-label="VOICEMATE AI Cover Illustration">
+  <defs>
+    <linearGradient id="cov-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#F2ECE1"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="598" height="178" rx="12" fill="url(#cov-bg)" stroke="#E0D8C8" stroke-width="1.5"/>
+  <rect x="1" y="1" width="598" height="4" rx="2" fill="#4A6B53"/>
+  <text x="28" y="48" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" fill="#B38D44" letter-spacing="1.6">AI VOICE ASSISTANT SYSTEM</text>
+  <text x="28" y="94" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800" fill="#1C1E21" letter-spacing="1">VOICEMATE AI</text>
+  <rect x="28" y="114" width="64" height="3" rx="1.5" fill="#4A6B53"/>
+  <text x="28" y="146" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#5A606B">SATYAM KUMAR KAPRI // PROJECT SHOWCASE</text>
+  <g transform="translate(405, 38)" fill="none" stroke-linecap="round"><line x1="20" y1="45" x2="20" y2="65" stroke="#4A6B53" stroke-width="4"/><line x1="36" y1="30" x2="36" y2="80" stroke="#B38D44" stroke-width="4"/><line x1="52" y1="16" x2="52" y2="94" stroke="#4A6B53" stroke-width="4"/><line x1="68" y1="26" x2="68" y2="84" stroke="#6C8E75" stroke-width="4"/><line x1="84" y1="12" x2="84" y2="98" stroke="#B38D44" stroke-width="4"/><line x1="100" y1="32" x2="100" y2="78" stroke="#4A6B53" stroke-width="4"/><line x1="116" y1="42" x2="116" y2="68" stroke="#B38D44" stroke-width="4"/></g>
+</svg>

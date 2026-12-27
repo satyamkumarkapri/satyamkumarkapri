@@ -1,5 +1,6 @@
 <!-- ========================================================================= -->
 <!-- SATYAM KUMAR KAPRI // 2ND-YEAR B.TECH CSE UNDERGRADUATE                 -->
+<!-- Automatic Light & Dark Mode via GitHub prefers-color-scheme            -->
 <!-- GitHub: https://github.com/satyamkumarkapri                               -->
 <!-- Portfolio: https://satyamkapri.tech                                      -->
 <!-- ========================================================================= -->
@@ -7,24 +8,44 @@
 <!-- 01 / HERO AND PROFESSIONAL IDENTITY -->
 <div align="center">
 
-  <img src="assets/hero-banner.svg" alt="Satyam Kumar Kapri — Computer Science Undergraduate and Aspiring Software Developer" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-banner.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/hero-banner.svg" />
+    <img src="assets/hero-banner.svg" alt="Satyam Kumar Kapri — Computer Science Undergraduate and Aspiring Software Developer" width="100%" />
+  </picture>
 
   <br/><br/>
 
   <a href="https://satyamkapri.tech" target="_blank">
-    <img src="assets/icons/btn-portfolio.svg" alt="Portfolio: satyamkapri.tech" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-portfolio.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-portfolio.svg" />
+      <img src="assets/icons/btn-portfolio.svg" alt="Portfolio: satyamkapri.tech" height="36" />
+    </picture>
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/satyamkumarkapri/" target="_blank">
-    <img src="assets/icons/btn-linkedin.svg" alt="LinkedIn: satyamkumarkapri" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-linkedin.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-linkedin.svg" />
+      <img src="assets/icons/btn-linkedin.svg" alt="LinkedIn: satyamkumarkapri" height="36" />
+    </picture>
   </a>
   &nbsp;
   <a href="https://www.codechef.com/users/kl_2500031975" target="_blank">
-    <img src="assets/icons/btn-codechef.svg" alt="CodeChef: 4-Star 2128 Peak" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-codechef.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-codechef.svg" />
+      <img src="assets/icons/btn-codechef.svg" alt="CodeChef: 4-Star 2128 Peak" height="36" />
+    </picture>
   </a>
   &nbsp;
   <a href="https://leetcode.com/u/satyamkapri17/" target="_blank">
-    <img src="assets/icons/btn-leetcode.svg" alt="LeetCode: 1975 Top 3.06%" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-leetcode.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-leetcode.svg" />
+      <img src="assets/icons/btn-leetcode.svg" alt="LeetCode: 1975 Top 3.06%" height="36" />
+    </picture>
   </a>
 
 </div>
@@ -32,7 +53,11 @@
 <br/>
 
 <div align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/section-divider.svg" />
+    <img src="assets/section-divider.svg" alt="" width="100%" />
+  </picture>
 </div>
 
 ## 01 / THE DEVELOPER IN PROGRESS
@@ -46,19 +71,31 @@ I enjoy turning ideas into practical projects, exploring new technologies and co
 My goal is to develop strong engineering fundamentals and build meaningful technology products.
 
 <div align="center">
-  <img src="assets/engineering-terminal.svg" alt="Satyam Kumar Kapri — Student Terminal Profile" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/engineering-terminal.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/engineering-terminal.svg" />
+    <img src="assets/engineering-terminal.svg" alt="Satyam Kumar Kapri — Student Terminal Profile" width="100%" />
+  </picture>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/section-divider.svg" />
+    <img src="assets/section-divider.svg" alt="" width="100%" />
+  </picture>
 </div>
 
 ## 02 / PROBLEM SOLVING & RECOGNITION
 
 <div align="center">
-  <img src="assets/cp-metrics.svg" alt="CodeChef and LeetCode Verified Competitive Programming Metrics" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cp-metrics.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/cp-metrics.svg" />
+    <img src="assets/cp-metrics.svg" alt="CodeChef and LeetCode Verified Competitive Programming Metrics" width="100%" />
+  </picture>
 </div>
 
 <br/>
@@ -84,13 +121,21 @@ My goal is to develop strong engineering fundamentals and build meaningful techn
 </table>
 
 <div align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/section-divider.svg" />
+    <img src="assets/section-divider.svg" alt="" width="100%" />
+  </picture>
 </div>
 
 ## 03 / TECHNOLOGY & LEARNING STACK
 
 <div align="center">
-  <img src="assets/technology-stack.svg" alt="Categorized Technology and Engineering Stack" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/technology-stack.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/technology-stack.svg" />
+    <img src="assets/technology-stack.svg" alt="Categorized Technology and Engineering Stack" width="100%" />
+  </picture>
 </div>
 
 <br/>
@@ -121,7 +166,7 @@ My goal is to develop strong engineering fundamentals and build meaningful techn
 <table width="100%">
   <tr>
     <td align="center" width="50%" height="100"><img src="assets/icons/react.svg" alt="React" width="44" height="44" /><br/><sub><b>React</b></sub></td>
-    <td align="center" width="50%" height="100"><img src="assets/icons/nextjs.svg" alt="Next.js" width="44" height="44" /><br/><sub><b>Next.js</b></sub></td>
+    <td align="center" width="50%" height="100"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/icons/nextjs.svg" /><img src="assets/icons/nextjs.svg" alt="Next.js" width="44" height="44" /></picture><br/><sub><b>Next.js</b></sub></td>
   </tr>
   <tr>
     <td align="center" width="50%" height="100"><img src="assets/icons/vite.svg" alt="Vite" width="44" height="44" /><br/><sub><b>Vite</b></sub></td>
@@ -170,14 +215,14 @@ My goal is to develop strong engineering fundamentals and build meaningful techn
 <table width="100%">
   <tr>
     <td align="center" width="25%" height="100"><img src="assets/icons/git.svg" alt="Git" width="44" height="44" /><br/><sub><b>Git</b></sub></td>
-    <td align="center" width="25%" height="100"><img src="assets/icons/github.svg" alt="GitHub" width="44" height="44" /><br/><sub><b>GitHub</b></sub></td>
+    <td align="center" width="25%" height="100"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/icons/github.svg" /><img src="assets/icons/github.svg" alt="GitHub" width="44" height="44" /></picture><br/><sub><b>GitHub</b></sub></td>
     <td align="center" width="25%" height="100"><img src="assets/icons/docker.svg" alt="Docker" width="44" height="44" /><br/><sub><b>Docker</b></sub></td>
     <td align="center" width="25%" height="100"><img src="assets/icons/linux.svg" alt="Linux" width="44" height="44" /><br/><sub><b>Linux</b></sub></td>
   </tr>
   <tr>
     <td align="center" width="25%" height="100"><img src="assets/icons/postman.svg" alt="Postman" width="44" height="44" /><br/><sub><b>Postman</b></sub></td>
     <td align="center" width="25%" height="100"><img src="assets/icons/aws.svg" alt="AWS" width="44" height="44" /><br/><sub><b>AWS</b></sub></td>
-    <td align="center" width="25%" height="100"><img src="assets/icons/vercel.svg" alt="Vercel" width="44" height="44" /><br/><sub><b>Vercel</b></sub></td>
+    <td align="center" width="25%" height="100"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/vercel.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/icons/vercel.svg" /><img src="assets/icons/vercel.svg" alt="Vercel" width="44" height="44" /></picture><br/><sub><b>Vercel</b></sub></td>
     <td align="center" width="25%" height="100"><img src="assets/icons/render.svg" alt="Render" width="44" height="44" /><br/><sub><b>Render</b></sub></td>
   </tr>
 </table>
@@ -187,7 +232,11 @@ My goal is to develop strong engineering fundamentals and build meaningful techn
 </table>
 
 <div align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/section-divider.svg" />
+    <img src="assets/section-divider.svg" alt="" width="100%" />
+  </picture>
 </div>
 
 ## 04 / SELECTED PROJECTS & BUILDS
@@ -196,7 +245,11 @@ My goal is to develop strong engineering fundamentals and build meaningful techn
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/project-javaverse.svg" alt="JavaVerse Cover" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-javaverse.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/project-javaverse.svg" />
+  <img src="assets/project-javaverse.svg" alt="JavaVerse Cover" width="100%" />
+</picture>
 
 ### 01 · JavaVerse
 `EDUCATION & ALGORITHM VISUALIZATION`
@@ -210,7 +263,11 @@ Interactive Java and Data Structures & Algorithms learning platform designed to 
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/project-hospital-navigation.svg" alt="Hospital Navigation System Cover" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-hospital-navigation.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/project-hospital-navigation.svg" />
+  <img src="assets/project-hospital-navigation.svg" alt="Hospital Navigation System Cover" width="100%" />
+</picture>
 
 ### 02 · Hospital Navigation System
 `HEALTHCARE TECHNOLOGY / INTELLIGENT NAVIGATION SYSTEM`
@@ -226,7 +283,11 @@ An intelligent, multi-floor hospital navigation and triage web application power
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/project-oakridge.svg" alt="Oakridge Academy Cover" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-oakridge.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/project-oakridge.svg" />
+  <img src="assets/project-oakridge.svg" alt="Oakridge Academy Cover" width="100%" />
+</picture>
 
 ### 03 · Oakridge Academy
 `ACADEMIC ERP & STUDENT MANAGEMENT`
@@ -240,7 +301,11 @@ Role-based academic ERP and student management platform with academic reporting,
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/project-voicemate.svg" alt="VoiceMate AI Cover" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-voicemate.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/project-voicemate.svg" />
+  <img src="assets/project-voicemate.svg" alt="VoiceMate AI Cover" width="100%" />
+</picture>
 
 ### 04 · VoiceMate AI
 `ARTIFICIAL INTELLIGENCE & VOICE SYSTEMS`
@@ -255,7 +320,11 @@ AI-powered voice assistant project focused on natural speech interaction, intent
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/project-skilltrack.svg" alt="SkillTrack Maharashtra Cover" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-skilltrack.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/project-skilltrack.svg" />
+  <img src="assets/project-skilltrack.svg" alt="SkillTrack Maharashtra Cover" width="100%" />
+</picture>
 
 ### 05 · SkillTrack Maharashtra
 `GOVTECH & SKILLING DATA INTELLIGENCE`
@@ -269,7 +338,11 @@ Full-stack skilling outcomes and impact intelligence platform engineered for SIH
 </td>
 <td width="50%" valign="top">
 
-<img src="assets/project-microhttp.svg" alt="MicroHTTP Server Cover" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-microhttp.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/light/project-microhttp.svg" />
+  <img src="assets/project-microhttp.svg" alt="MicroHTTP Server Cover" width="100%" />
+</picture>
 
 ### 06 · MicroHTTP Server
 `SYSTEMS PROGRAMMING & NETWORKING`
@@ -286,38 +359,66 @@ High-concurrency HTTP/1.1 web server engineered in C11 using Linux sockets, edge
 
 <div align="center">
   <a href="https://github.com/satyamkumarkapri?tab=repositories" target="_blank">
-    <img src="assets/icons/btn-explore-repos.svg" alt="Explore All Repositories" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-explore-repos.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-explore-repos.svg" />
+      <img src="assets/icons/btn-explore-repos.svg" alt="Explore All Repositories" height="36" />
+    </picture>
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/section-divider.svg" />
+    <img src="assets/section-divider.svg" alt="" width="100%" />
+  </picture>
 </div>
 
 ## 05 / GITHUB DEVELOPMENT ACTIVITY
 
 <div align="center">
 
-  <img src="https://github-stats-extended.vercel.app/api?username=satyamkumarkapri&show_icons=true&bg_color=090B10&title_color=D6B46A&text_color=F1F3F7&icon_color=4CA8FF&border_color=232A3B&border_radius=10" height="175" alt="Satyam Kumar Kapri GitHub Statistics" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=satyamkumarkapri&show_icons=true&bg_color=090B10&title_color=D6B46A&text_color=F1F3F7&icon_color=4CA8FF&border_color=232A3B&border_radius=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=satyamkumarkapri&show_icons=true&bg_color=FAF7F2&title_color=4A6B53&text_color=1C1E21&icon_color=B38D44&border_color=E0D8C8&border_radius=10" />
+    <img src="https://github-stats-extended.vercel.app/api?username=satyamkumarkapri&show_icons=true&bg_color=090B10&title_color=D6B46A&text_color=F1F3F7&icon_color=4CA8FF&border_color=232A3B&border_radius=10" height="175" alt="Satyam Kumar Kapri GitHub Statistics" />
+  </picture>
   &nbsp;
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=satyamkumarkapri&layout=compact&bg_color=090B10&title_color=D6B46A&text_color=F1F3F7&border_color=232A3B&border_radius=10" height="175" alt="Satyam Kumar Kapri Top Programming Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=satyamkumarkapri&layout=compact&bg_color=090B10&title_color=D6B46A&text_color=F1F3F7&border_color=232A3B&border_radius=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=satyamkumarkapri&layout=compact&bg_color=FAF7F2&title_color=4A6B53&text_color=1C1E21&border_color=E0D8C8&border_radius=10" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=satyamkumarkapri&layout=compact&bg_color=090B10&title_color=D6B46A&text_color=F1F3F7&border_color=232A3B&border_radius=10" height="175" alt="Satyam Kumar Kapri Top Programming Languages" />
+  </picture>
 
   <br/><br/>
 
-  <img src="https://streak-stats.demolab.com/?user=satyamkumarkapri&background=090B10&border=232A3B&stroke=232A3B&ring=4CA8FF&fire=D6B46A&currStreakNum=F1F3F7&sideNums=F1F3F7&currStreakLabel=D6B46A&sideLabels=929AAA&dates=929AAA&border_radius=10" alt="GitHub Contribution Streak" width="92%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=satyamkumarkapri&background=090B10&border=232A3B&stroke=232A3B&ring=4CA8FF&fire=D6B46A&currStreakNum=F1F3F7&sideNums=F1F3F7&currStreakLabel=D6B46A&sideLabels=929AAA&dates=929AAA&border_radius=10" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=satyamkumarkapri&background=FAF7F2&border=E0D8C8&stroke=E0D8C8&ring=4A6B53&fire=B38D44&currStreakNum=1C1E21&sideNums=1C1E21&currStreakLabel=4A6B53&sideLabels=5A606B&dates=5A606B&border_radius=10" />
+    <img src="https://streak-stats.demolab.com/?user=satyamkumarkapri&background=090B10&border=232A3B&stroke=232A3B&ring=4CA8FF&fire=D6B46A&currStreakNum=F1F3F7&sideNums=F1F3F7&currStreakLabel=D6B46A&sideLabels=929AAA&dates=929AAA&border_radius=10" alt="GitHub Contribution Streak" width="92%" />
+  </picture>
 
   <br/><br/>
 
-  <img src="https://github-activity-chart.vercel.app/graph?username=satyamkumarkapri&bg_color=090B10&color=929AAA&line=4CA8FF&point=D6B46A&area=true&area_color=151922&border_color=232A3B" alt="GitHub Contribution Activity Graph" width="92%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-activity-chart.vercel.app/graph?username=satyamkumarkapri&bg_color=090B10&color=929AAA&line=4CA8FF&point=D6B46A&area=true&area_color=151922&border_color=232A3B" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-activity-chart.vercel.app/graph?username=satyamkumarkapri&bg_color=FAF7F2&color=5A606B&line=4A6B53&point=B38D44&area=true&area_color=F2ECE1&border_color=E0D8C8" />
+    <img src="https://github-activity-chart.vercel.app/graph?username=satyamkumarkapri&bg_color=090B10&color=929AAA&line=4CA8FF&point=D6B46A&area=true&area_color=151922&border_color=232A3B" alt="GitHub Contribution Activity Graph" width="92%" />
+  </picture>
 
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/section-divider.svg" />
+    <img src="assets/section-divider.svg" alt="" width="100%" />
+  </picture>
 </div>
 
 ## 06 / CONTRIBUTION ANIMATION
@@ -333,13 +434,21 @@ High-concurrency HTTP/1.1 web server engineered in C11 using Linux sockets, edge
 <br/>
 
 <div align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/section-divider.svg" />
+    <img src="assets/section-divider.svg" alt="" width="100%" />
+  </picture>
 </div>
 
 ## 07 / CURRENT LEARNING DIRECTION
 
 <div align="center">
-  <img src="assets/engineering-roadmap.svg" alt="Current Engineering Direction Roadmap" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/engineering-roadmap.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/engineering-roadmap.svg" />
+    <img src="assets/engineering-roadmap.svg" alt="Current Learning Direction Roadmap" width="100%" />
+  </picture>
 </div>
 
 <br/>
@@ -353,7 +462,11 @@ High-concurrency HTTP/1.1 web server engineered in C11 using Linux sockets, edge
 <br/>
 
 <div align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/section-divider.svg" />
+    <img src="assets/section-divider.svg" alt="" width="100%" />
+  </picture>
 </div>
 
 ## 08 / LET'S CONNECT
@@ -361,41 +474,77 @@ High-concurrency HTTP/1.1 web server engineered in C11 using Linux sockets, edge
 <div align="center">
 
   <a href="https://satyamkapri.tech" target="_blank">
-    <img src="assets/icons/btn-portfolio.svg" alt="Portfolio: satyamkapri.tech" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-portfolio.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-portfolio.svg" />
+      <img src="assets/icons/btn-portfolio.svg" alt="Portfolio: satyamkapri.tech" height="36" />
+    </picture>
   </a>
   &nbsp;
   <a href="https://github.com/satyamkumarkapri" target="_blank">
-    <img src="assets/icons/btn-github.svg" alt="GitHub: satyamkumarkapri" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-github.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-github.svg" />
+      <img src="assets/icons/btn-github.svg" alt="GitHub: satyamkumarkapri" height="36" />
+    </picture>
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/satyamkumarkapri/" target="_blank">
-    <img src="assets/icons/btn-linkedin.svg" alt="LinkedIn: satyamkumarkapri" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-linkedin.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-linkedin.svg" />
+      <img src="assets/icons/btn-linkedin.svg" alt="LinkedIn: satyamkumarkapri" height="36" />
+    </picture>
   </a>
   &nbsp;
   <a href="https://x.com/satyam_kapri" target="_blank">
-    <img src="assets/icons/btn-x.svg" alt="X (Twitter): @satyam_kapri" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-x.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-x.svg" />
+      <img src="assets/icons/btn-x.svg" alt="X (Twitter): @satyam_kapri" height="36" />
+    </picture>
   </a>
 
   <br/><br/>
 
   <a href="https://www.instagram.com/its.satyamkapri/" target="_blank">
-    <img src="assets/icons/btn-instagram.svg" alt="Instagram: its.satyamkapri" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-instagram.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-instagram.svg" />
+      <img src="assets/icons/btn-instagram.svg" alt="Instagram: its.satyamkapri" height="36" />
+    </picture>
   </a>
   &nbsp;
   <a href="https://www.snapchat.com/add/its.satyamkapri" target="_blank">
-    <img src="assets/icons/btn-snapchat.svg" alt="Snapchat: its.satyamkapri" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-snapchat.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-snapchat.svg" />
+      <img src="assets/icons/btn-snapchat.svg" alt="Snapchat: its.satyamkapri" height="36" />
+    </picture>
   </a>
   &nbsp;
   <a href="https://leetcode.com/u/satyamkapri17/" target="_blank">
-    <img src="assets/icons/btn-leetcode.svg" alt="LeetCode: satyamkapri17" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-leetcode.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-leetcode.svg" />
+      <img src="assets/icons/btn-leetcode.svg" alt="LeetCode: satyamkapri17" height="36" />
+    </picture>
   </a>
   &nbsp;
   <a href="https://www.codechef.com/users/kl_2500031975" target="_blank">
-    <img src="assets/icons/btn-codechef.svg" alt="CodeChef: kl_2500031975" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-codechef.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-codechef.svg" />
+      <img src="assets/icons/btn-codechef.svg" alt="CodeChef: kl_2500031975" height="36" />
+    </picture>
   </a>
   &nbsp;
   <a href="mailto:satyamkumarkapri17@gmail.com">
-    <img src="assets/icons/btn-email.svg" alt="Email Satyam Kumar Kapri" height="36" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/icons/btn-email.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/icons/btn-email.svg" />
+      <img src="assets/icons/btn-email.svg" alt="Email Satyam Kumar Kapri" height="36" />
+    </picture>
   </a>
 
 </div>

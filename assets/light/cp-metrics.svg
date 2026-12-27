@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Competitive Programming Verified Metrics">
+  <rect x="1" y="1" width="1198" height="208" rx="14" fill="#FAF7F2" stroke="#E0D8C8" stroke-width="1.5"/>
+
+  <g transform="translate(24, 22)">
+    <rect x="0" y="0" width="564" height="166" rx="12" fill="#F2ECE1" stroke="#E0D8C8" stroke-width="1.2"/>
+    <rect x="0" y="0" width="564" height="4" rx="2" fill="#B38D44"/>
+    <text x="24" y="36" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700" fill="#B38D44" letter-spacing="1.8">CODECHEF // @kl_2500031975</text>
+    <rect x="440" y="18" width="100" height="24" rx="6" fill="#FAF7F2" stroke="#B38D44" stroke-opacity="0.6"/>
+    <text x="490" y="34" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#B38D44">4★ RATED</text>
+
+    <text x="24" y="88" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="800" fill="#1C1E21">2,128</text>
+    <text x="144" y="86" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#5A606B">Peak Contest Rating</text>
+
+    <line x1="24" y1="112" x2="540" y2="112" stroke="#E0D8C8" stroke-width="1"/>
+    <text x="24" y="140" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="13" fill="#1C1E21">Division 2 · 4★ Programmer</text>
+    <text x="540" y="140" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#5A606B">Verified Profile</text>
+  </g>
+
+  <g transform="translate(612, 22)">
+    <rect x="0" y="0" width="564" height="166" rx="12" fill="#F2ECE1" stroke="#E0D8C8" stroke-width="1.2"/>
+    <rect x="0" y="0" width="564" height="4" rx="2" fill="#4A6B53"/>
+    <text x="24" y="36" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="700" fill="#4A6B53" letter-spacing="1.8">LEETCODE // @satyamkapri17</text>
+    <rect x="440" y="18" width="100" height="24" rx="6" fill="#FAF7F2" stroke="#4A6B53" stroke-opacity="0.6"/>
+    <text x="490" y="34" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="700" fill="#4A6B53">KNIGHT</text>
+
+    <text x="24" y="88" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="800" fill="#1C1E21">1,975</text>
+    <text x="144" y="86" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#5A606B">Contest Rating · Top 3.06% (#26,585)</text>
+
+    <line x1="24" y1="112" x2="540" y2="112" stroke="#E0D8C8" stroke-width="1"/>
+    <text x="24" y="140" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="13" fill="#1C1E21">218 Solved (98E · 92M · 28H)</text>
+    <text x="540" y="140" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#4A6B53">14 Contests · 100d Badge</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Satyam Kumar Kapri Student Terminal Profile">
+  <rect x="1" y="1" width="1198" height="318" rx="14" fill="#FAF7F2" stroke="#E0D8C8" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="40" rx="14" fill="#F2ECE1"/>
+  <rect x="1" y="28" width="1198" height="14" fill="#F2ECE1"/>
+  <line x1="1" y1="42" x2="1199" y2="42" stroke="#E0D8C8" stroke-width="1"/>
+  <circle cx="24" cy="21" r="6" fill="#FF5F56"/>
+  <circle cx="44" cy="21" r="6" fill="#FFBD2E"/>
+  <circle cx="64" cy="21" r="6" fill="#27C93F"/>
+  <text x="600" y="25" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#5A606B">satyam@klu-cse: ~/profile — zsh</text>
+
+  <g font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="14">
+    <text x="32" y="78" fill="#4A6B53">❯</text>
+    <text x="50" y="78" font-weight="700" fill="#B38D44">whoami</text>
+    <text x="32" y="102" font-weight="600" fill="#1C1E21">Satyam Kumar Kapri</text>
+    <text x="32" y="122" fill="#5A606B">Second-Year Computer Science Undergraduate</text>
+
+    <text x="32" y="158" fill="#4A6B53">❯</text>
+    <text x="50" y="158" font-weight="700" fill="#B38D44">education</text>
+    <text x="32" y="182" font-weight="600" fill="#1C1E21">B.Tech Computer Science &amp; Engineering</text>
+    <text x="32" y="202" fill="#5A606B">KL University</text>
+
+    <text x="32" y="238" fill="#4A6B53">❯</text>
+    <text x="50" y="238" font-weight="700" fill="#B38D44">interests</text>
+    <text x="32" y="262" fill="#1C1E21">Artificial Intelligence · Machine Learning</text>
+    <text x="32" y="282" fill="#1C1E21">Java &amp; DSA · Full-Stack Development · System Design</text>
+  </g>
+
+  <g font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="14">
+    <text x="620" y="78" fill="#4A6B53">❯</text>
+    <text x="638" y="78" font-weight="700" fill="#B38D44">current_focus</text>
+    <rect x="620" y="94" width="544" height="106" rx="10" fill="#F2ECE1" stroke="#E0D8C8" stroke-width="1"/>
+    <text x="642" y="122" fill="#4A6B53">•</text>
+    <text x="660" y="122" fill="#1C1E21">Building practical projects</text>
+    <text x="642" y="150" fill="#4A6B53">•</text>
+    <text x="660" y="150" fill="#1C1E21">Strengthening programming fundamentals</text>
+    <text x="642" y="178" fill="#4A6B53">•</text>
+    <text x="660" y="178" fill="#1C1E21">Exploring AI-powered applications</text>
+
+    <text x="620" y="232" fill="#4A6B53">❯</text>
+    <text x="638" y="232" font-weight="700" fill="#B38D44">philosophy</text>
+    <rect x="620" y="246" width="544" height="48" rx="10" fill="#F2ECE1" stroke="#E0D8C8" stroke-width="1"/>
+    <text x="642" y="275" font-weight="600" fill="#4A6B53">"Learn Deeply. Build Consistently. Improve Continuously."</text>
+  </g>
+</svg>

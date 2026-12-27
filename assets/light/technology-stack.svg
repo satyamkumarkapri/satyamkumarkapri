@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Technology and Engineering Stack Overview">
+  <rect x="1" y="1" width="1198" height="308" rx="14" fill="#FAF7F2" stroke="#E0D8C8" stroke-width="1.5"/>
+  
+  <g transform="translate(24, 22)">
+    <rect x="0" y="0" width="564" height="78" rx="10" fill="#F2ECE1" stroke="#E0D8C8" stroke-width="1.2"/>
+    <circle cx="22" cy="26" r="4.5" fill="#B38D44"/>
+    <text x="36" y="30" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" fill="#B38D44" letter-spacing="1.4">01 // PROGRAMMING LANGUAGES</text>
+    <text x="22" y="56" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#1C1E21">Java · Python · JavaScript · TypeScript · C · SQL · HTML · CSS</text>
+  </g>
+  <g transform="translate(612, 22)">
+    <rect x="0" y="0" width="564" height="78" rx="10" fill="#F2ECE1" stroke="#E0D8C8" stroke-width="1.2"/>
+    <circle cx="22" cy="26" r="4.5" fill="#4A6B53"/>
+    <text x="36" y="30" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" fill="#4A6B53" letter-spacing="1.4">02 // FRONTEND</text>
+    <text x="22" y="56" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#1C1E21">React · Next.js · Vite · Tailwind CSS</text>
+  </g>
+  <g transform="translate(24, 116)">
+    <rect x="0" y="0" width="564" height="78" rx="10" fill="#F2ECE1" stroke="#E0D8C8" stroke-width="1.2"/>
+    <circle cx="22" cy="26" r="4.5" fill="#6C8E75"/>
+    <text x="36" y="30" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" fill="#6C8E75" letter-spacing="1.4">03 // BACKEND</text>
+    <text x="22" y="56" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#1C1E21">Spring Boot · Node.js · FastAPI</text>
+  </g>
+  <g transform="translate(612, 116)">
+    <rect x="0" y="0" width="564" height="78" rx="10" fill="#F2ECE1" stroke="#E0D8C8" stroke-width="1.2"/>
+    <circle cx="22" cy="26" r="4.5" fill="#B38D44"/>
+    <text x="36" y="30" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" fill="#B38D44" letter-spacing="1.4">04 // DATABASES</text>
+    <text x="22" y="56" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#1C1E21">PostgreSQL · MongoDB · Neon</text>
+  </g>
+  <g transform="translate(24, 210)">
+    <rect x="0" y="0" width="564" height="78" rx="10" fill="#F2ECE1" stroke="#E0D8C8" stroke-width="1.2"/>
+    <circle cx="22" cy="26" r="4.5" fill="#4A6B53"/>
+    <text x="36" y="30" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" fill="#4A6B53" letter-spacing="1.4">05 // AI / ML</text>
+    <text x="22" y="56" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#1C1E21">PyTorch · OpenCV · Hugging Face · Generative AI</text>
+  </g>
+  <g transform="translate(612, 210)">
+    <rect x="0" y="0" width="564" height="78" rx="10" fill="#F2ECE1" stroke="#E0D8C8" stroke-width="1.2"/>
+    <circle cx="22" cy="26" r="4.5" fill="#B38D44"/>
+    <text x="36" y="30" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" fill="#B38D44" letter-spacing="1.4">06 // TOOLS &amp; CLOUD</text>
+    <text x="22" y="56" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" fill="#1C1E21">Git · GitHub · Docker · Linux · Postman · AWS · Vercel · Render</text>
+  </g>
+</svg>
