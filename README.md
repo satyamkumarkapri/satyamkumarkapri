@@ -142,92 +142,97 @@ My goal is to develop strong engineering fundamentals and build meaningful techn
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<h4>PROGRAMMING LANGUAGES</h4>
+<h4>PROGRAMMING</h4>
 
+<h5>Programming Languages</h5>
 <table width="100%">
   <tr>
-    <td align="center" width="25%" height="100"><img src="assets/icons/java.svg" alt="Java" width="42" height="42" /><br/><sub><b>Java</b></sub></td>
-    <td align="center" width="25%" height="100"><img src="assets/icons/python.svg" alt="Python" width="42" height="42" /><br/><sub><b>Python</b></sub></td>
-    <td align="center" width="25%" height="100"><img src="assets/icons/javascript.svg" alt="JavaScript" width="42" height="42" /><br/><sub><b>JavaScript</b></sub></td>
-    <td align="center" width="25%" height="100"><img src="assets/icons/typescript.svg" alt="TypeScript" width="42" height="42" /><br/><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="50%" height="96"><img src="assets/icons/java.svg" alt="Java" width="40" height="40" /><br/><sub><b>Java</b></sub></td>
+    <td align="center" width="50%" height="96"><img src="assets/icons/python.svg" alt="Python" width="40" height="40" /><br/><sub><b>Python</b></sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%" height="100"><img src="assets/icons/c.svg" alt="C" width="42" height="42" /><br/><sub><b>C</b></sub></td>
-    <td align="center" width="25%" height="100"><img src="assets/icons/sql.svg" alt="SQL" width="42" height="42" /><br/><sub><b>SQL</b></sub></td>
-    <td align="center" width="25%" height="100"><img src="assets/icons/html5.svg" alt="HTML5" width="42" height="42" /><br/><sub><b>HTML5</b></sub></td>
-    <td align="center" width="25%" height="100"><img src="assets/icons/css3.svg" alt="CSS3" width="42" height="42" /><br/><sub><b>CSS3</b></sub></td>
-  </tr>
-</table>
-
-<h4>FRONTEND DEVELOPMENT</h4>
-
-<table width="100%">
-  <tr>
-    <td align="center" width="33%" height="100"><img src="assets/icons/react.svg" alt="React" width="42" height="42" /><br/><sub><b>React</b></sub></td>
-    <td align="center" width="33%" height="100"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/icons/nextjs.svg" /><img src="assets/icons/nextjs.svg" alt="Next.js" width="42" height="42" /></picture><br/><sub><b>Next.js</b></sub></td>
-    <td align="center" width="34%" height="100"><img src="assets/icons/vite.svg" alt="Vite" width="42" height="42" /><br/><sub><b>Vite</b></sub></td>
+    <td align="center" width="50%" height="96"><img src="assets/icons/javascript.svg" alt="JavaScript" width="40" height="40" /><br/><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="50%" height="96"><img src="assets/icons/typescript.svg" alt="TypeScript" width="40" height="40" /><br/><sub><b>TypeScript</b></sub></td>
   </tr>
   <tr>
-    <td align="center" width="33%" height="100"><img src="assets/icons/tailwindcss.svg" alt="Tailwind CSS" width="42" height="42" /><br/><sub><b>Tailwind CSS</b></sub></td>
-    <td width="33%"></td>
-    <td width="34%"></td>
+    <td align="center" width="50%" height="96"><img src="assets/icons/c.svg" alt="C" width="40" height="40" /><br/><sub><b>C</b></sub></td>
+    <td align="center" width="50%" height="96"><img src="assets/icons/sql.svg" alt="SQL" width="40" height="40" /><br/><sub><b>SQL</b></sub></td>
   </tr>
-</table>
-
-<h4>BACKEND DEVELOPMENT</h4>
-
-<table width="100%">
   <tr>
-    <td align="center" width="33%" height="100"><img src="assets/icons/springboot.svg" alt="Spring Boot" width="42" height="42" /><br/><sub><b>Spring Boot</b></sub></td>
-    <td align="center" width="33%" height="100"><img src="assets/icons/nodejs.svg" alt="Node.js" width="42" height="42" /><br/><sub><b>Node.js</b></sub></td>
-    <td align="center" width="34%" height="100"><img src="assets/icons/fastapi.svg" alt="FastAPI" width="42" height="42" /><br/><sub><b>FastAPI</b></sub></td>
+    <td align="center" width="50%" height="96"><img src="assets/icons/html5.svg" alt="HTML5" width="40" height="40" /><br/><sub><b>HTML5</b></sub></td>
+    <td align="center" width="50%" height="96"><img src="assets/icons/css3.svg" alt="CSS3" width="40" height="40" /><br/><sub><b>CSS3</b></sub></td>
   </tr>
 </table>
 
 </td>
-<td width="50%" valign="top">
+<td width="34%" valign="top">
 
-<h4>DATABASES</h4>
+<h4>DEVELOPMENT</h4>
 
+<h5>Frontend Development</h5>
 <table width="100%">
   <tr>
-    <td align="center" width="33%" height="100"><img src="assets/icons/postgresql.svg" alt="PostgreSQL" width="42" height="42" /><br/><sub><b>PostgreSQL</b></sub></td>
-    <td align="center" width="33%" height="100"><img src="assets/icons/mongodb.svg" alt="MongoDB" width="42" height="42" /><br/><sub><b>MongoDB</b></sub></td>
-    <td align="center" width="34%" height="100"><img src="assets/icons/neon.svg" alt="Neon" width="42" height="42" /><br/><sub><b>Neon</b></sub></td>
+    <td align="center" width="50%" height="96"><img src="assets/icons/react.svg" alt="React" width="40" height="40" /><br/><sub><b>React</b></sub></td>
+    <td align="center" width="50%" height="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/nextjs.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/icons/nextjs.svg" /><img src="assets/icons/nextjs.svg" alt="Next.js" width="40" height="40" /></picture><br/><sub><b>Next.js</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" height="96"><img src="assets/icons/vite.svg" alt="Vite" width="40" height="40" /><br/><sub><b>Vite</b></sub></td>
+    <td align="center" width="50%" height="96"><img src="assets/icons/tailwindcss.svg" alt="Tailwind CSS" width="40" height="40" /><br/><sub><b>Tailwind CSS</b></sub></td>
   </tr>
 </table>
 
-<h4>AI / MACHINE LEARNING</h4>
-
+<h5>Backend Development</h5>
 <table width="100%">
   <tr>
-    <td align="center" width="50%" height="100"><img src="assets/icons/pytorch.svg" alt="PyTorch" width="42" height="42" /><br/><sub><b>PyTorch</b></sub></td>
-    <td align="center" width="50%" height="100"><img src="assets/icons/opencv.svg" alt="OpenCV" width="42" height="42" /><br/><sub><b>OpenCV</b></sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" height="100"><img src="assets/icons/huggingface.svg" alt="Hugging Face" width="42" height="42" /><br/><sub><b>Hugging Face</b></sub></td>
-    <td align="center" width="50%" height="100"><img src="assets/icons/generative-ai.svg" alt="Generative AI" width="42" height="42" /><br/><sub><b>Generative AI</b></sub></td>
+    <td align="center" width="33%" height="96"><img src="assets/icons/springboot.svg" alt="Spring Boot" width="40" height="40" /><br/><sub><b>Spring Boot</b></sub></td>
+    <td align="center" width="33%" height="96"><img src="assets/icons/nodejs.svg" alt="Node.js" width="40" height="40" /><br/><sub><b>Node.js</b></sub></td>
+    <td align="center" width="34%" height="96"><img src="assets/icons/fastapi.svg" alt="FastAPI" width="40" height="40" /><br/><sub><b>FastAPI</b></sub></td>
   </tr>
 </table>
 
-<h4>DEVELOPER TOOLS &amp; CLOUD</h4>
+</td>
+<td width="33%" valign="top">
 
+<h4>INFRASTRUCTURE &amp; AI</h4>
+
+<h5>Databases</h5>
 <table width="100%">
   <tr>
-    <td align="center" width="20%" height="100"><img src="assets/icons/git.svg" alt="Git" width="40" height="40" /><br/><sub><b>Git</b></sub></td>
-    <td align="center" width="20%" height="100"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/icons/github.svg" /><img src="assets/icons/github.svg" alt="GitHub" width="40" height="40" /></picture><br/><sub><b>GitHub</b></sub></td>
-    <td align="center" width="20%" height="100"><img src="assets/icons/docker.svg" alt="Docker" width="40" height="40" /><br/><sub><b>Docker</b></sub></td>
-    <td align="center" width="20%" height="100"><img src="assets/icons/linux.svg" alt="Linux" width="40" height="40" /><br/><sub><b>Linux</b></sub></td>
-    <td align="center" width="20%" height="100"><img src="assets/icons/postman.svg" alt="Postman" width="40" height="40" /><br/><sub><b>Postman</b></sub></td>
+    <td align="center" width="33%" height="96"><img src="assets/icons/postgresql.svg" alt="PostgreSQL" width="40" height="40" /><br/><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="33%" height="96"><img src="assets/icons/mongodb.svg" alt="MongoDB" width="40" height="40" /><br/><sub><b>MongoDB</b></sub></td>
+    <td align="center" width="34%" height="96"><img src="assets/icons/neon.svg" alt="Neon" width="40" height="40" /><br/><sub><b>Neon</b></sub></td>
+  </tr>
+</table>
+
+<h5>AI / ML</h5>
+<table width="100%">
+  <tr>
+    <td align="center" width="50%" height="96"><img src="assets/icons/pytorch.svg" alt="PyTorch" width="40" height="40" /><br/><sub><b>PyTorch</b></sub></td>
+    <td align="center" width="50%" height="96"><img src="assets/icons/opencv.svg" alt="OpenCV" width="40" height="40" /><br/><sub><b>OpenCV</b></sub></td>
   </tr>
   <tr>
-    <td align="center" width="20%" height="100"><img src="assets/icons/aws.svg" alt="AWS" width="40" height="40" /><br/><sub><b>AWS</b></sub></td>
-    <td align="center" width="20%" height="100"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/vercel.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/icons/vercel.svg" /><img src="assets/icons/vercel.svg" alt="Vercel" width="40" height="40" /></picture><br/><sub><b>Vercel</b></sub></td>
-    <td align="center" width="20%" height="100"><img src="assets/icons/render.svg" alt="Render" width="40" height="40" /><br/><sub><b>Render</b></sub></td>
-    <td align="center" width="20%" height="100"><img src="assets/icons/vscode.svg" alt="VS Code" width="40" height="40" /><br/><sub><b>VS Code</b></sub></td>
-    <td align="center" width="20%" height="100"><img src="assets/icons/eclipse.svg" alt="Eclipse IDE" width="40" height="40" /><br/><sub><b>Eclipse IDE</b></sub></td>
+    <td align="center" width="50%" height="96"><img src="assets/icons/huggingface.svg" alt="Hugging Face" width="40" height="40" /><br/><sub><b>Hugging Face</b></sub></td>
+    <td align="center" width="50%" height="96"><img src="assets/icons/generative-ai.svg" alt="Generative AI" width="40" height="40" /><br/><sub><b>Generative AI</b></sub></td>
+  </tr>
+</table>
+
+<h5>Developer Tools &amp; Cloud</h5>
+<table width="100%">
+  <tr>
+    <td align="center" width="20%" height="96"><img src="assets/icons/git.svg" alt="Git" width="38" height="38" /><br/><sub><b>Git</b></sub></td>
+    <td align="center" width="20%" height="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/icons/github.svg" /><img src="assets/icons/github.svg" alt="GitHub" width="38" height="38" /></picture><br/><sub><b>GitHub</b></sub></td>
+    <td align="center" width="20%" height="96"><img src="assets/icons/docker.svg" alt="Docker" width="38" height="38" /><br/><sub><b>Docker</b></sub></td>
+    <td align="center" width="20%" height="96"><img src="assets/icons/linux.svg" alt="Linux" width="38" height="38" /><br/><sub><b>Linux</b></sub></td>
+    <td align="center" width="20%" height="96"><img src="assets/icons/postman.svg" alt="Postman" width="38" height="38" /><br/><sub><b>Postman</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="20%" height="96"><img src="assets/icons/aws.svg" alt="AWS" width="38" height="38" /><br/><sub><b>AWS</b></sub></td>
+    <td align="center" width="20%" height="96"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/vercel.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/light/icons/vercel.svg" /><img src="assets/icons/vercel.svg" alt="Vercel" width="38" height="38" /></picture><br/><sub><b>Vercel</b></sub></td>
+    <td align="center" width="20%" height="96"><img src="assets/icons/render.svg" alt="Render" width="38" height="38" /><br/><sub><b>Render</b></sub></td>
+    <td align="center" width="20%" height="96"><img src="assets/icons/vscode.svg" alt="VS Code" width="38" height="38" /><br/><sub><b>VS Code</b></sub></td>
+    <td align="center" width="20%" height="96"><img src="assets/icons/eclipse.svg" alt="Eclipse IDE" width="38" height="38" /><br/><sub><b>Eclipse IDE</b></sub></td>
   </tr>
 </table>
 
